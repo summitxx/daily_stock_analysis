@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "daily-news": {
+      "command": "uv",
+      "args": ["--directory", "/path/to/daily-news", "run", "daily-news-mcp"],
+      "type": "stdio"
+    }
+  }
+}
